@@ -1,10 +1,6 @@
 name: Publish Selenium Site
 
-on:
-  push:
-    branches:
-      - dev
-
+on: workflow_dispatch
 jobs:
   deploy:
     # Skip job based on the commit message
